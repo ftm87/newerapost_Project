@@ -17,8 +17,8 @@ import org.junit.runner.RunWith;
 
         },
        features = {"src/test/resources/features"},
-        glue = {"getLandEstate/stepDefinitons", "getLandEstate/hooks"},
-        tags = "@US07",
+        glue = {"newerapost/stepDefs", "newerapost/hooks"},
+        tags = "@US01TC01",
         dryRun = false,
         monochrome = false
 )
