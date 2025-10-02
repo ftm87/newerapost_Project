@@ -40,6 +40,10 @@ public class CreatPage {
     @FindBy(xpath = "//span[normalize-space(text())='Preview']")
     public WebElement previewButton;
 
+    //button[normalize-space(text())='Back to Form']
+    @FindBy(xpath = "//button[normalize-space(text())='Back to Form']")
+    public WebElement previewButtonverfy;
+
 
     @FindBy(xpath = "//span[normalize-space(text())='Drafts']")
     public WebElement draftButton;
@@ -48,5 +52,31 @@ public class CreatPage {
     @FindBy(xpath = "//input[@placeholder='Search options...']")
     public WebElement categoryButton;
 
+
+
+    @FindBy(xpath = "//*[local-name()='svg' and contains(@class,'lucide-upload')]")
+    public WebElement uploadButton;
+
+
+
+
+    @FindBy(xpath = "//div[@contenteditable='true' and contains(@class,'tiptap')]")
+    public WebElement bodyBox;
+
+    @FindBy(xpath = "//textarea[@name='description']")
+    public WebElement descriptionBox;
+
+
+    @FindBy(xpath = "//button[normalize-space()='Save as Draft']")
+    public WebElement draftSaveButton;
+
+
+    @FindBy(xpath = "//button[@type='submit']")
+    public WebElement publishButton;
+
+
+
+    @FindBy(xpath = "//input[@placeholder='+ Add Tags']")
+    public WebElement tagsBox;
 
 }

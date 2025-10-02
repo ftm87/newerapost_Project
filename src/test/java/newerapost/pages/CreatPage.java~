@@ -46,7 +46,33 @@ public class CreatPage {
 
 
     @FindBy(xpath = "//input[@placeholder='Search options...']")
+    public WebElement categoryButton;
+
+
+
+    @FindBy(xpath = "//*[local-name()='svg' and contains(@class,'lucide-upload')]")
+    public WebElement uploadButton;
+
+
+
+
+    @FindBy(xpath = "//div[@contenteditable='true' and contains(@class,'tiptap')]")
+    public WebElement bodyBox;
+
+    @FindBy(xpath = "//textarea[@name='description']")
+    public WebElement descriptionBox;
+
+
+    @FindBy(xpath = "//button[normalize-space()='Save as Draft']")
+    public WebElement draftSaveButton;
+
+
+    @FindBy(xpath = "//button[@type='submit']")
     public WebElement publishButton;
 
+
+
+    @FindBy(xpath = "//input[@placeholder='+ Add Tags']")
+    public WebElement tagsBox;
 
 }
